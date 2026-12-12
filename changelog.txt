@@ -1,0 +1,9 @@
+  Versión 1.1.0 - Diciembre 2026
+  
+  • Nueva gestión completa de recibos electrónicos
+  • Importación de PDF e imágenes
+  • Marcado automático de recibos pagados
+  • Manual de usuario integrado
+  • Ventana maximizada al iniciar
+  • Corrección de errores de conexión a la base de datos
+  • Optimización del rendimiento general
